@@ -28,6 +28,6 @@ Despite the leakage, underlying business signals were identified:
 *   **Power BI:** Two-tab dashboard for Data Quality Audit & Risk Segmentation.
 
 ## 📁 Files
-*   `Fibe_Loan_Analysis.pbix` - Interactive Power BI Dashboard
+*   `Loan_Default_Analysis.pbix` - Interactive Power BI Dashboard
 *   `load_data.py` - Python script to load CSV to Postgres
 *   `Page1.png`, `Page2.png` - Dashboard screenshots
